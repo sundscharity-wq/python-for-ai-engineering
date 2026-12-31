@@ -76,6 +76,32 @@ print(a * b)  # Multiplication: 100
 print(a / b)  # Division: 4.0
 ```
 
+## Lesson 5: Conditions (if, elif, else)
+
+Conditions allow a Python program to make decisions. The `if` and `elif` keywords check conditions, while `else` runs when none of the earlier conditions are true.
+
+The examples in this lesson check whether someone is an adult and evaluate an examination score.
+
+[View the Lesson 5 Python code](Lesson5_conditions.py).
+
+```python
+age = 18
+
+if age >= 18:
+    print("You are an adult")
+else:
+    print("You are not an adult")
+
+score = 45
+
+if score >= 70:
+    print("Excellent")
+elif score >= 50:
+    print("Pass")
+else:
+    print("Fail")
+```
+
 ## Next practice: Getting input from a user
 
 This is the next exercise to practise with Python's `input()` function.
@@ -94,6 +120,7 @@ print("You are", age, "years old")
 - [x] Displaying personal information
 - [x] Basic data types and `type()`
 - [x] Basic arithmetic operators
+- [x] Conditions using `if`, `elif`, and `else`
 - [ ] Practise `input()` (next lesson)
 
 More lessons and projects will be added as I learn.
